@@ -249,6 +249,20 @@ body.portfolio-body {
     transform: translateY(-1px);
 }
 
+.btn-portfolio--accent {
+    background: rgba(24, 27, 32, 0.78);
+    border-color: var(--accent-border);
+    color: var(--accent);
+}
+
+.btn-portfolio--accent:hover,
+.btn-portfolio--accent:focus-visible {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
 .btn-portfolio:focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: 2px;
@@ -642,6 +656,34 @@ body.portfolio-body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.9rem;
     margin-top: 1.5rem;
+}
+
+.about-resume-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.15s var(--ease-ui), transform 0.15s var(--ease-ui);
+}
+
+.about-resume-link:hover,
+.about-resume-link:focus-visible {
+    color: var(--accent-hover);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transform: translateY(-1px);
+}
+
+.about-resume-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
 }
 
 .about-highlight-card {
@@ -2033,6 +2075,7 @@ textarea.contact-form__input {
     .site-navbar .nav-link::after,
     .site-navbar__status,
     .btn-portfolio,
+    .about-resume-link,
     .hero-editor__window,
     .tooling-callout,
     .skills-card,
@@ -2051,6 +2094,7 @@ textarea.contact-form__input {
     }
 
     .btn-portfolio:hover,
+    .about-resume-link:hover,
     .hero-editor:hover .hero-editor__window,
     .tooling-callout:hover,
     .skills-card:hover,
