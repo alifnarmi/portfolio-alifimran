@@ -1,35 +1,37 @@
-# Portfolio Website Setup Instructions
+# Muhamad Alif Imran — Software Developer Portfolio
 
-## Requirements
-- XAMPP (or any local server software like WAMP, Laragon, etc.)
+Personal portfolio website for **Muhamad Alif Imran**, a Computer Science (Multimedia Computing) graduate seeking entry-level opportunities in software engineering, full-stack development, backend development, and frontend web development.
 
-## Steps to Set Up Locally:
-1. Install and run XAMPP.
-2. Start the Apache service in the XAMPP Control Panel.
-3. Extract the contents of this zip file to the `htdocs` directory inside your XAMPP installation folder.
-4. Open your browser and go to `http://localhost/portfolio` (replace `portfolio` with the name of the folder you created).
-5. Your website should now be accessible.
-
-# Individual Assignment | Portfolio
-
-Description:  
-This is a responsive and interactive website designed to showcase a portfolio. The website aims to provide visitors with a smooth and engaging user experience, offering essential information and easy navigation.
-
-## Features
-- Contact Form: A simple and user-friendly form that allows visitors to reach out directly.
-- Lightbox Image Gallery: Visually appealing and responsive image gallery with a lightbox effect for enhanced viewing.
-- Responsive Design: The website is optimized for various devices, ensuring seamless browsing on desktops, tablets, and smartphones.
+**Live Portfolio:** https://alifnarmi.github.io/portfolio-alifimran/
 
 ## Technologies Used
-- HTML5: For creating the structure of the website.
-- CSS3: Used for styling and responsive design.
-- JavaScript: To implement interactive features, such as the form validation.
-- Bootstrap Studio: For efficient layout design and front-end development.
-- Bootstrap Framework: To ensure a mobile-first, responsive, and sleek design.
 
-## Special Features
-- Lightbox Integration: View images in a pop-up, full-screen overlay for a more engaging experience.
-- Form Validation: Ensure correct and complete user input on the contact form.
+- **HTML5 & CSS3** — Semantic section structure, custom CSS design tokens, and responsive CSS Grid / Flexbox layouts
+- **JavaScript (ES5/ES6)** — Mobile navigation collapse handling, active section highlighting, and form integration
+- **Bootstrap 5** — Responsive navbar, project detail modals, and screenshot carousels
 
-## Contact
-For any questions or feedback, feel free to reach out via the contact form on the website or through my social media and Whatsapp.
+## Featured Projects
+
+1. **WeSellEverything (WSE)** *(In Development)* — Full-stack Laravel, Livewire, Alpine.js, Tailwind CSS, Filament, and MySQL/MariaDB e-commerce catalogue and racing simulator rental booking platform, supported by Docker and DBeaver workflows.
+2. **PPAS Acknowledgement Form Portal** — Laravel, PHP, and MySQL internal portal developed during internship at Perbadanan Perpustakaan Awam Selangor to digitize item transport submissions, approvals, status tracking, and PDF generation.
+3. **PaddyHero** — 2D educational farming simulator built in Unity and C# to raise climate change awareness.
+4. **Resilience Reach**, **Roast & Roll Cafe System**, and **CoinControl** — Academic web and mobile application projects.
+
+## Local Preview
+
+This is a static site with no build step or package manager dependencies required.
+
+1. Clone or download the repository.
+2. Open `index.html` directly in a modern browser, or serve the folder locally:
+
+   ```bash
+   python -m http.server 8000
+   ```
+
+   Then visit `http://localhost:8000`.
+
+## GitHub Pages Deployment
+
+1. Push the repository changes to the `main` branch on GitHub (`alifnarmi/portfolio-alifimran`).
+2. In the GitHub repository **Settings → Pages**, set the source to deploy from the `main` branch root (`/`).
+3. GitHub Pages publishes the site to https://alifnarmi.github.io/portfolio-alifimran/.
